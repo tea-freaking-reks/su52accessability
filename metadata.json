@@ -1,0 +1,6 @@
+{
+  "name": "Landing Page",
+  "description": "A clean foundational landing page ready for custom domain connection and team collaboration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
